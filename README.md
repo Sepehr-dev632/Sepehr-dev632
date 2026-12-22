@@ -12,6 +12,7 @@
 |---|---|
 | [notes-from-the-bench](https://github.com/Sepehr-dev632/notes-from-the-bench) | Practical notes from real bugs and fixes, with sources and measured numbers |
 | [pcb-agent-playbook](https://github.com/Sepehr-dev632/pcb-agent-playbook) | A skill that teaches coding agents to edit PCBs safely |
+| [bench-skills](https://github.com/Sepehr-dev632/bench-skills) | Skills for coding agents with tested scripts, first one: make CAM G-code safe for Klipper |
 
 ## Find me
 - LinkedIn: [sepehr-ramezanidev632](https://www.linkedin.com/in/sepehr-ramezanidev632)
